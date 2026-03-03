@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav ul{
+    
+    display: flex;  
+    margin-right: 400px;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 20px;
+   
+   
+}
+li{
+    
+    list-style: none;
+    padding: 5px;
+   
+   
+}
+a{
+    text-decoration: none;
+    color: white;
+   
+
+   
+}
+body{
+     background-image: url(./Assets/pngtree-creative-blue-robot-face-smart-technology-background-material-facecitymotor-carstarry-skydata-image_73222.jpg);
+     background-size: cover;
+}
+.menu{
+    background:transparent;
+    color: white;
+    font-size: 20px;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+   
+}
+header h1{
+     font-size: 50px;
+     margin-left: 150px;
+}
+
+select{
+    border: none;
+
+}
+h1{
+    color: white;
+
+   
+
+}
+section{
+    display: flex;
+    margin-top: 100px;
+}
+.text-content{
+    color: white;
+    margin-left: 50px;
+    margin-top: 100px;
+    
+}
+.text-content h1{
+    font-size: 50px;
+
+}
+span{
+    color:black
+}
+button{
+    color: white;
+    background-color: navy;
+    padding: 10px;
+    border-radius: 50px;
+    margin-top: 20px;
+}
+.icon{
+    margin-top: 30px;
+    margin-left: 5px;
+    
+}
+.icon i{
+    padding-right: 20px;
+}
+
+.text-content p{
+    margin-top: 10px;
+}
+.img-content{
+    margin-left: 100px;
+}
+img{
+    border-radius: 20px;
+}
+.pic{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+.get{
+    background-color: navy;
+    padding: 5px;
+    border-radius: 50px;
+    margin-left: 10px;
+
+}
